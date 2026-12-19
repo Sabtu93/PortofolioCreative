@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Rifqi Fauzan — Graphic & Web Designer</title>
+  <meta name="description" content="Portofolio Muhammad Rifqi Fauzan, Graphic & Web Designer dengan pengalaman kerja di bidang produksi, IT support, admin sales, dan gudang." />
+
+  <!-- Ganti favicon di assets/images/favicon.png -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a href="#top" class="nav__mark">RF<span class="nav__mark-dot">.</span></a>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#experience" class="nav__link" data-i18n="navExperience">Pengalaman</a></li>
+        <li><a href="#work" class="nav__link" data-i18n="navWork">Karya</a></li>
+        <li><a href="#reviews" class="nav__link" data-i18n="navReviews">Ulasan</a></li>
+        <li><a href="#skills" class="nav__link" data-i18n="navSkills">Keahlian</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta" data-i18n="navContact">Kontak</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="language-toggle" id="languageToggle" type="button" aria-label="Ubah bahasa ke Inggris" title="Ubah bahasa ke Inggris">
+          <span class="language-toggle__option is-active" data-language-option="id" aria-hidden="true">ID</span>
+          <span class="language-toggle__option" data-language-option="en" aria-hidden="true">EN</span>
+        </button>
+        <button class="nav__toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero container">
+      <div class="hero__content">
+        <div class="hero__eyebrow"><span class="hero__eyebrow-dot"></span><span data-i18n="heroEyebrow">Portofolio kreatif · Bandung, Indonesia</span></div>
+        <h1 class="hero__title"><span data-i18n="heroTitleFirst">Ide yang baik</span><br /><span data-i18n="heroTitleSecond">layak tampil </span><em data-i18n="heroTitleAccent">berbeda.</em></h1>
+        <p class="hero__lede" data-i18n="heroLede">
+          Saya Muhammad Rifqi Fauzan — Graphic &amp; Web Designer yang memadukan kepekaan visual dengan pengalaman nyata di bidang operasional, IT, dan administrasi.
+        </p>
+        <div class="hero__actions">
+          <a href="#work" class="btn btn--primary"><span data-i18n="heroWorkCta">Jelajahi karya</span><span aria-hidden="true">↗</span></a>
+          <a href="#contact" class="btn btn--ghost" data-i18n="heroContactCta">Mari berkolaborasi</a>
+        </div>
+        <dl class="hero__stats">
+          <div class="hero__stat"><dt data-i18n="statExperience">Tahun pengalaman</dt><dd>3<span>+</span></dd></div>
+          <div class="hero__stat"><dt data-i18n="statProjects">Proyek desain</dt><dd>40<span>+</span></dd></div>
+          <div class="hero__stat"><dt data-i18n="statClients">Klien &amp; instansi</dt><dd>05</dd></div>
+        </dl>
+      </div>
+      <div class="hero__visual" aria-label="Foto Muhammad Rifqi Fauzan" data-i18n-aria="heroImageLabel">
+        <div class="hero__visual-orbit hero__visual-orbit--one"></div>
+        <div class="hero__visual-orbit hero__visual-orbit--two"></div>
+        <div class="hero__portrait">
+          <img src="assets/images/IMG_0482.jpg" alt="Muhammad Rifqi Fauzan" />
+        </div>
+        <div class="hero__note hero__note--top"><span>DESIGN</span><span>×</span><span>DETAIL</span></div>
+        <div class="hero__note hero__note--bottom"><span class="hero__note-mark">✳</span><span>Visual-first<br /><b>always curious.</b></span></div>
+        <span class="hero__visual-index">RF — 2026</span>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="experience container">
+      <h2 class="section-title" data-i18n="experienceTitle">Pengalaman kerja</h2>
+      <p class="section-lede" data-i18n="experienceLede">3 peran di PT Usaha Bersama Textile & PT Hans Maju Textile, 2023–2026.</p>
+
+      <ol class="timeline">
+        <li class="timeline__item">
+          <div class="timeline__date">2026</div>
+          <div class="timeline__body">
+            <h3 data-i18n="jobProduction">Produksi · PT Usaha Bersama Textile</h3>
+            <ul class="timeline__highlights">
+              <li data-i18n="jobProductionPoint1">Bernegosiasi dengan vendor dan menjaga hubungan kerja sama.</li>
+              <li data-i18n="jobProductionPoint2">Memastikan material dan kebutuhan operasional tersedia untuk mendukung produksi.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__date">2024 — 2025</div>
+          <div class="timeline__body">
+            <h3 data-i18n="jobItSupport">IT Support · PT Usaha Bersama Textile</h3>
+            <ul class="timeline__highlights">
+              <li data-i18n="jobItSupportPoint">Menangani permintaan pembaruan fitur pada modul Odoo, khususnya Odoo 14.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <div class="timeline__date">2023–2024</div>
+          <div class="timeline__body">
+            <h3 data-i18n="jobSales">Admin Sales &amp; Gudang · PT Hans Maju Textile</h3>
+            <ul class="timeline__highlights">
+              <li data-i18n="jobSalesPoint1">Mencatat pesanan dan mengelola dokumen transaksi penjualan.</li>
+              <li data-i18n="jobSalesPoint2">Menyusun laporan penjualan harian dan bulanan.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="work" class="work container">
+      <h2 class="section-title" data-i18n="workTitle">Proyek &amp; karya</h2>
+      <p class="section-lede" data-i18n="workLede">Pilihan karya desain dan web.</p>
+
+      <article class="work__featured">
+        <div class="work__featured-text">
+          <span class="work__tag" data-i18n="featuredTag">Desain grafis · 5 materi promosi</span>
+          <h3 data-i18n="featuredTitle">Kedai Ayam Mercon Bang Jago</h3>
+          <p data-i18n="featuredDescription">Konten promosi menu dan penawaran untuk media sosial.</p>
+        </div>
+        <div class="work__featured-visual">
+          <div class="slider-container" role="region" aria-label="Carousel desain Kedai Ayam Mercon Bang Jago" data-i18n-aria="sliderLabel" tabindex="0">
+            <div class="slider-track">
+              <div class="slide"><img src="assets/images/1.png" alt="Desain promosi menu baru Bang Jago" data-i18n-alt="slideAlt1" /></div>
+              <div class="slide"><img src="assets/images/2.png" alt="Desain promosi diskon 20 persen Bang Jago" data-i18n-alt="slideAlt2" /></div>
+              <div class="slide"><img src="assets/images/3.png" alt="Desain promosi menu level 2 Bang Jago" data-i18n-alt="slideAlt3" /></div>
+              <div class="slide"><img src="assets/images/4.png" alt="Desain promosi menu level 3 Bang Jago" data-i18n-alt="slideAlt4" /></div>
+              <div class="slide"><img src="assets/images/5.png" alt="Desain promosi es teh Bang Jago" data-i18n-alt="slideAlt5" /></div>
+            </div>
+            <button class="slider-btn prev" type="button" data-slider-direction="-1" aria-label="Desain sebelumnya" data-i18n-aria="sliderPrevious">&#10094;</button>
+            <button class="slider-btn next" type="button" data-slider-direction="1" aria-label="Desain berikutnya" data-i18n-aria="sliderNext">&#10095;</button>
+            <div class="slider-controls">
+              <span class="slider-count" aria-live="polite"><b class="slider-current">01</b> / 05</span>
+              <div class="slider-dots" role="group" aria-label="Pilih desain" data-i18n-aria="sliderDotsLabel"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="work__grid">
+        <article class="work__card">
+          <div class="work__thumbnail work__thumbnail--logo">
+            <img src="assets/images/logo.png" alt="Logo STONES HERE." />
+          </div>
+          <span class="work__tag" data-i18n="stonesTag">Website · Streetwear</span>
+          <h3>STONES HERE. — Streetwear for your own way</h3>
+          <p data-i18n="stonesDescription">Website brand streetwear dengan karakter visual bold.</p>
+          <div class="work__links">
+            <a href="https://sabtu93.github.io/Sabtu93-STONES-HERE-Website/" target="_blank" rel="noopener" data-i18n="openWebsite">Buka website</a>
+          </div>
+        </article>
+
+        <article class="work__card">
+          <div class="work__thumbnail">
+            <img src="assets/images/funtex-demo-preview.svg" alt="Tampilan terbaru halaman utama FUNTEX Warehouse" data-i18n-alt="funtexImageAlt" />
+          </div>
+          <span class="work__tag" data-i18n="demoTag">Demo aplikasi</span>
+          <h3>FUNTEX Warehouse</h3>
+          <p data-i18n="funtexDescription">Demo sistem manajemen pergudangan.</p>
+          <div class="work__links">
+            <a href="https://sabtu93.github.io/Warehouse-Tex-Demo/" target="_blank" rel="noopener" data-i18n="openDemo">Buka demo</a>
+          </div>
+        </article>
+
+        <article class="work__card">
+          <div class="work__thumbnail work__thumbnail--stock" aria-hidden="true">
+            <div class="stock-preview">
+              <span class="stock-preview__brand">BERKAHLENS <b>OPTIK</b></span>
+              <span class="stock-preview__title" data-i18n="stockingTitle">Stok Opname</span>
+              <span class="stock-preview__row"><i></i><i></i><i></i></span>
+              <span class="stock-preview__row"><i></i><i></i><i></i></span>
+              <span class="stock-preview__row"><i></i><i></i><i></i></span>
+            </div>
+          </div>
+          <span class="work__tag" data-i18n="demoTag">Demo aplikasi</span>
+          <h3 data-i18n="stockProjectTitle">Stok Opname · Berkahlens</h3>
+          <p data-i18n="stockDescription">Demo aplikasi stok opname optik.</p>
+          <div class="work__links">
+            <a href="https://sabtu93.github.io/stock-opname-optik-demo/" target="_blank" rel="noopener" data-i18n="openDemo">Buka demo</a>
+          </div>
+        </article>
+
+        <article class="work__card">
+          <div class="work__thumbnail work__thumbnail--prototype">
+            <iframe
+              src="https://embed.figma.com/proto/2wUNPUanV2vJpkUBqmxOZq/Kasir-Kita-%E2%80%93-Prototipe?node-id=1-17&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=1%3A17&amp;embed-host=share"
+              title="Prototipe interaktif Kasir Kita di Figma"
+              loading="lazy"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <span class="work__tag" data-i18n="prototypeTag">Prototipe interaktif</span>
+          <h3>Kasir Kita</h3>
+          <p data-i18n="cashierDescription">Prototipe kasir yang bisa dicoba langsung.</p>
+          <div class="work__links">
+            <a href="https://www.figma.com/proto/2wUNPUanV2vJpkUBqmxOZq/Kasir-Kita-%E2%80%93-Prototipe?node-id=1-17&amp;p=f&amp;t=IClZ2e3j83uOBPfB-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=1%3A17" target="_blank" rel="noopener" data-i18n="openFigma">Buka di Figma</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section id="reviews" class="reviews container">
+      <div class="reviews__heading">
+        <div>
+          <span class="section-kicker" data-i18n="reviewsKicker">Kesan &amp; kolaborasi</span>
+          <h2 class="section-title" data-i18n="reviewsTitle">Ulasan</h2>
+        </div>
+        <p class="reviews__intro" data-i18n="reviewsIntro">Perspektif dari berbagai sudut pandang dan pengalaman.</p>
+      </div>
+      <div class="reviews__grid">
+        <article class="reviews__card">
+          <span class="reviews__label" data-i18n="reviewKhafieLabel">Ilmu Hukum</span>
+          <span class="reviews__quote-mark" aria-hidden="true">“</span>
+          <blockquote data-i18n="reviewKhafieQuote">Desain yang dibuat terasa rapi dan pesannya mudah dipahami. Proses komunikasi juga jelas sehingga kebutuhan kami bisa disampaikan dengan baik.</blockquote>
+          <p class="reviews__source"><strong>Khafie</strong><span data-i18n="reviewKhafieRole">Ilmu Hukum · UIN Sunan Gunung Djati Bandung</span></p>
+        </article>
+        <article class="reviews__card">
+          <span class="reviews__label" data-i18n="reviewMutiaraLabel">Humas</span>
+          <span class="reviews__quote-mark" aria-hidden="true">“</span>
+          <blockquote data-i18n="reviewMutiaraQuote">Materi visualnya terlihat menarik dan informasinya tersusun jelas, sehingga cocok untuk mendukung kebutuhan komunikasi dan publikasi.</blockquote>
+          <p class="reviews__source"><strong>Mutiara Bintang Nabila</strong><span data-i18n="reviewMutiaraRole">Humas · UIN Sunan Gunung Djati Bandung</span></p>
+        </article>
+        <article class="reviews__card">
+          <span class="reviews__label" data-i18n="reviewHilmyLabel">Senior Designer</span>
+          <span class="reviews__quote-mark" aria-hidden="true">“</span>
+          <blockquote data-i18n="reviewHilmyQuote">Rifqi memiliki kepekaan visual yang baik dan memperhatikan detail. Ia terbuka terhadap masukan serta menjaga konsistensi desain dari ide hingga hasil akhir.</blockquote>
+          <p class="reviews__source"><strong>Hilmy</strong><span data-i18n="reviewHilmyRole">Senior Designer</span></p>
+        </article>
+      </div>
+      <a href="mailto:muhdrifqifauzan@gmail.com?subject=Ulasan%20Portofolio" class="reviews__link"><span data-i18n="reviewCta">Punya ulasan asli? Kirim di sini</span><span aria-hidden="true">↗</span></a>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="skills container">
+      <h2 class="section-title" data-i18n="skillsTitle">Keahlian</h2>
+
+      <div class="skills__grid">
+        <div class="skills__group">
+          <h3 data-i18n="skillGraphicTitle">Desain Grafis</h3>
+          <ul>
+            <li>Adobe Illustrator</li>
+            <li>Adobe Photoshop</li>
+            <li>Canva</li>
+            <li data-i18n="skillTypography">Tata Letak &amp; Tipografi</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3 data-i18n="skillWebTitle">Desain Web</h3>
+          <ul>
+            <li data-i18n="skillUiDesign">Desain Tampilan Website (UI)</li>
+            <li>Figma</li>
+            <li data-i18n="skillHtmlCss">HTML &amp; CSS Dasar</li>
+            <li data-i18n="skillResponsive">Desain Responsif</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3 data-i18n="skillOperationsTitle">Operasional &amp; Administrasi</h3>
+          <ul>
+            <li data-i18n="skillOffice">Microsoft Office &amp; Google Workspace</li>
+            <li data-i18n="skillRecords">Pengelolaan Arsip &amp; Dokumen</li>
+            <li data-i18n="skillScheduling">Penjadwalan &amp; Koordinasi</li>
+            <li data-i18n="skillCorrespondence">Korespondensi &amp; Pelaporan</li>
+          </ul>
+        </div>
+        <div class="skills__group">
+          <h3 data-i18n="skillCodingTitle">Pemrograman &amp; Pengembangan</h3>
+          <ul>
+            <li>Java</li>
+            <li>JavaScript</li>
+            <li>PHP</li>
+            <li>Python</li>
+            <li>Flutter</li>
+            <li>Android Studio</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="contact container">
+      <h2 class="section-title" data-i18n="contactTitle">Mari berbincang</h2>
+      <p class="contact__lede" data-i18n="contactLede">
+        Sedang merancang sesuatu dan butuh orang untuk mewujudkannya?
+        Kotak masuk saya selalu terbuka.
+      </p>
+
+      <a href="mailto:muhdrifqifauzan@gmail.com" class="contact__email">muhdrifqifauzan@gmail.com</a>
+
+      <ul class="contact__social">
+        <li><a href="https://github.com/Sabtu93" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/muhammad-rifqi-fauzan-05233b3a6/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/sabtubinminggu?stkn=OXRjMXZxcGh5bzZq" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; <span id="year"></span> Muhammad Rifqi Fauzan. <span data-i18n="footerNote">Dibuat dengan perhatian pada detail.</span></p>
+      <a href="#top" class="site-footer__top" data-i18n="backToTop">Kembali ke atas</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

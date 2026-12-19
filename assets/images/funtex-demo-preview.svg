@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#214c8f" />
+      <stop offset="1" stop-color="#173d79" />
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#background)" />
+  <g fill="none" stroke="#8eb5f4" stroke-opacity=".08" stroke-width="76">
+    <circle cx="850" cy="285" r="290" />
+    <circle cx="850" cy="285" r="405" />
+    <circle cx="850" cy="285" r="520" />
+  </g>
+  <rect x="72" y="52" width="56" height="56" rx="14" fill="#eaf1ff" />
+  <text x="100" y="91" fill="#214c8f" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="middle">F</text>
+  <text x="148" y="89" fill="#fff" font-family="Arial, sans-serif" font-size="29" font-weight="700">FUNTEX</text>
+  <text x="260" y="89" fill="#d9e6ff" font-family="Arial, sans-serif" font-size="26">warehouse</text>
+  <text x="74" y="180" fill="#d8e6ff" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">STOK KAIN LEBIH TERATUR</text>
+  <text x="72" y="267" fill="#fff" font-family="Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">Setiap gulung</text>
+  <text x="72" y="342" fill="#fff" font-family="Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">tercatat dalam</text>
+  <text x="72" y="417" fill="#b9d1ff" font-family="Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">yard.</text>
+  <text x="74" y="470" fill="#e3edff" font-family="Arial, sans-serif" font-size="20">Kelola kain, barcode gulungan, scan transaksi, dan stok opname.</text>
+  <text x="74" y="510" fill="#d8e6ff" font-family="Arial, sans-serif" font-size="14" letter-spacing="2">SISTEM INVENTORY TEXTILE  •  FUNTEX</text>
+</svg>
